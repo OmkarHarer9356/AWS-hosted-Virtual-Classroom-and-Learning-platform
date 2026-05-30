@@ -1,75 +1,98 @@
-# AWS-hosted-Virtual-Classroom-and-Learning-platform
-Category: 
-Cloud Deployment | Web Application | AWS Cloud Practitioner 
-Skills Utilized: 
-•	Core Python 
-•	Flask Framework 
-•	AWS EC2, S3, RDS 
-•	MySQL 
-•	HTML, CSS, JavaScript 
-•	Git & GitHub 
+# AWS-hosted Virtual Classroom and Learning Platform
 
-1.	Project Overview: 
-In the modern era of digital learning, building a secure, scalable, and flexible virtual classroom is crucial. This project demonstrates the integration of Flask and multiple AWS services to develop a cloud-native educational platform. 
-Deployed on AWS EC2, the application leverages Amazon S3 for content storage and Amazon RDS (MySQL) for user and application data. Users can register, log in, and access course materials hosted on the cloud — making the platform both effective and expandable for future needs. 
- 
-2.	Key Features: 
-•	Scalable Infrastructure using EC2 
-•	Secure File Storage using S3 
-•	User Management via RDS (MySQL) 
-•	Responsive Web UI for students and instructors 
-•	Seamless Cloud Integration with GitHub 
- 
-4.	Final Project Flow: 
-4.1	Create an AWS Account: 
-•	Sign up and verify your account. 
-•	Explore the AWS Management Console. 
-4.2	Create an S3 Bucket and Upload Data: 
-•	Create a bucket (e.g., aws-classroom-content). 
-•	Upload files (PDFs, videos). 
-•	Set proper permissions (public or signed URLs). 
-4.3	Create an RDS Instance (MySQL): 
-•	Launch RDS with MySQL engine. 
-•	Configure DB instance and create a database. 
-•	Connect using MySQL Workbench to create tables. 
-4.4	Launch and Configure EC2 Instance: 
-•	Launch instance with Amazon Linux 2 or Ubuntu. 
-•	Set security groups and SSH key pair. 
-•	Install Python, Flask, MySQL client. 
-4.5	Develop Flask App: 
-•	Build routes for register, login, content. 
-•	Create templates: home.html, register.html, login.html, content.html. 
-•	Use Bootstrap for styling. 
-•	Connect app to AWS S3 (using boto3) and RDS. 
-4.6	Deploy Flask App on EC2: 
-•	SSH into EC2. 
-•	Clone GitHub repository. • Install dependencies: pip install -r requirements.txt. 
-•	Run app using Gunicorn + Nginx (optional). 
-4.7	Upload Code to GitHub: 
-•	Create repository. 
-•	Push project files with commits and documentation. 
-4.8	Test Scenarios: 
-•	Scenario 1: Student Registration and Login 
-•	Scenario 2: Admin Upload of Course Materials 
-•	Scenario 3: Downloading Course Content 
- 
-5.	User Scenarios: 
-Scenario 1: Student Registration and Course Access 
-•	User: Alice Johnson 
-•	Process: Registers via form, logs in, and accesses course content from S3. 
-Scenario 2: Admin Uploads Course Materials 
-•	User: System Admin 
-•	Process: Uploads PDFs; content is stored in S3 and metadata is updated in RDS. 
-Scenario 3: Student Downloading Course Content 
-•	User: Bob Patel 
-•	Process: Selects a file, clicks a link, and downloads directly from S3. 
- 
-6.	Challenges Faced: 
-•	Learning AWS services and IAM policies 
-•	Managing AWS credentials securely 
-•	Flask and AWS integration (using boto3) 
-•	RDS connection issues and MySQL Workbench setup 
-•	Debugging EC2 deployment issues 
- 
-8.	Conclusion: 
-This project highlights the integration of cloud computing with web development to build a fully operational virtual classroom. Leveraging AWS's scalability and Flask's simplicity, the platform achieves reliable user access, secure data handling, and an overall smooth educational experience.  
+## Project Overview
+
+This project is a **cloud-native virtual classroom** web application built using the Flask framework and hosted on AWS. It demonstrates the integration of core AWS services (EC2, S3, and RDS) to provide a secure, scalable, and responsive platform for digital learning.
+
+Students can register, log in, and access course materials, while administrators can upload and manage content. The project emphasizes modern cloud deployment practices and full-stack development.
+
+---
+
+## Folder Structure
+
+```
+AWS-hosted-Virtual-Classroom-and-Learning-Platform/
+├── Documentation/
+│   └── Final document.pdf
+├── static/
+├── templates/
+│   ├── content.html
+│   ├── home.html
+│   ├── login.html
+│   └── register.html
+├── app.py
+├── README.md
+├── requirements.txt
+└── tempCodeRunnerFile.py
+```
+
+---
+
+## Technologies Used
+
+- **Backend:** Python, Flask  
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap  
+- **Database:** MySQL (AWS RDS)  
+- **Cloud Services:** AWS EC2, S3, RDS  
+- **Other Tools:** Git & GitHub, MySQL Workbench, boto3
+
+---
+
+## Screen Shots
+
+### Home Page:
+![Home Page](https://drive.google.com/uc?export=view&id=1sBl4w-NyDVD9nvIy2aV10P1J9HCEyS1l)
+
+### Registration Page:
+![Registration Page](https://drive.google.com/uc?export=view&id=16kp8Leto7fludFmGJny8gs14olkp8QS_)
+
+### Login Page:
+![Login Page](https://drive.google.com/uc?export=view&id=1F2yvH4nqio_dg8v8D1vc1Q8sknttmOb9)
+
+### Content Page:
+![Content Page](https://drive.google.com/uc?export=view&id=1r4wsKWqOZUvhrvEG2axeuZrGIdHhnYtO)
+
+
+---
+
+## System Architecture
+
+1. **Frontend:** HTML/CSS/JS served via Flask templates
+2. **Backend:** Flask APIs managing user and file routes
+3. **Storage:** PDFs stored in S3
+4. **Database:** User and file metadata stored in RDS (MySQL)
+5. **Deployment:** Flask app hosted on EC2 
+
+---
+
+## Project Workflow
+
+1. **Create and Configure AWS Services:**
+   - AWS Account, S3 Bucket, RDS MySQL, EC2 Instance
+2. **Develop Flask App:**
+   - Build register/login routes
+   - Create templates: `home.html`, `register.html`, `login.html`, `content.html`
+   - Connect to S3 using `boto3` and to RDS using `pymysql`
+3. **Deploy Application:**
+   - SSH into EC2, clone GitHub repo, install dependencies
+   - Run Flask app using evelopment server
+4. **Push Code to GitHub**
+
+---
+
+## 👨‍🏫 User Scenarios
+
+### Student Registration and Login
+- Registers via web form, logs in, accesses course content stored on S3.
+
+### Admin Uploads Content
+- Uploads PDFs or videos to S3 with metadata stored in RDS.
+
+### Student Downloads Content
+- Clicks a file link to download directly from S3.
+  
+---
+
+## ✅ Conclusion
+
+This project showcases how web applications can be effectively deployed and scaled using AWS. With Flask at its core and AWS services powering the backend, it provides a modern, secure, and user-friendly experience for online learning platforms.
